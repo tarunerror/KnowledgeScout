@@ -72,7 +72,7 @@ OPENROUTER_API_KEY=your_openrouter_key_here
 
 ```bash
 # Clone or navigate to the repository
-cd kno-sco
+cd KnowledgeScout
 
 # Create .env file in root directory with your API keys
 echo "OPENAI_API_KEY=your_openai_key_here" > .env
@@ -367,7 +367,7 @@ curl "http://localhost:8000/api/docs/sample-doc-2?token=sample-share-token-123"
 ## 📁 Project Structure
 
 ```
-kno-sco/
+KnowledgeScout/
 ├── backend/
 │   ├── main.py              # FastAPI application
 │   ├── database.py          # Database initialization
