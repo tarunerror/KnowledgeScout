@@ -1,0 +1,12 @@
+{
+  "name": "KnowledgeScout",
+  "description": "A document upload and Q&A system with vector search",
+  "technologies": ["FastAPI", "React", "PostgreSQL", "pgvector"],
+  "features": [
+    "Document upload and processing",
+    "Vector similarity search",
+    "Q&A with source references",
+    "Query caching",
+    "Document sharing"
+  ]
+}
