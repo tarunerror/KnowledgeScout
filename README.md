@@ -1,0 +1,2 @@
+# KnowledgeScout
+RAG-Based QA
